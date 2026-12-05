@@ -5,7 +5,7 @@
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/dynamic-help-command)
 
 **Language:** JavaScript  
-`Discord` `Discord.js` `Slash Commands` `Help` `Utility` `Bot` `Code`
+`Discord` `discord.js` `Slash Commands` `Help` `Utility` `Bot` `Code`
 
 ## 🚀 Setup
 1. Put the code in a `help.js` file inside the `commands` folder
