@@ -4,6 +4,7 @@
 
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/dynamic-help-command)
 
+**Language:** JavaScript  
 `Discord` `Discord.js` `Slash Commands` `Help` `Utility` `Bot` `Code`
 
 ## 🚀 Setup
