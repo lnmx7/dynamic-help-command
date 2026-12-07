@@ -2,7 +2,7 @@
 
 > A /help command that reads all your bot's commands automatically and lists them with their descriptions, so you never have to update it by hand when you add a new command.
 
-[🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/dynamic-help-command)
+[🌐 Live page / صفحة المشروع](https://lnmxapp.com/w/dynamic-help-command)
 
 **Language:** JavaScript  
 `Discord` `discord.js` `Slash Commands` `Help` `Utility` `Bot` `Code`
@@ -33,6 +33,6 @@ See [`help.js`](help.js).
 أمر /help يقرأ كل أوامر بوتك تلقائياً ويعرضها مع وصفها، فلا تحتاج تحدّثه يدوياً كل ما أضفت أمر جديد.
 
 ---
-Made with ❤️ — more projects at https://ahmadds.qzz.io
+Made with ❤️ — more projects at https://lnmxapp.com
 
 📦 [All versions / كل الإصدارات](https://github.com/lnmx7/dynamic-help-command/releases)
